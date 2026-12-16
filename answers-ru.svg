@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ru" viewBox="0 0 464 85" width="928" height="170" role="img">
+<title>Предел для тысячи разных правильных ответов</title>
+<text x="0" y="14" text-anchor="start" font-family='"Times New Roman", Times, serif' font-size="12.6" font-style="normal" font-weight="bold" fill="#254c63">Не более 257 верных ответов</text>
+<text x="464" y="14" text-anchor="end" font-family='"Times New Roman", Times, serif' font-size="12.6" font-style="normal" font-weight="bold" fill="#172a36">Не менее 743 ошибок или пропусков</text>
+<rect x="0" y="22" width="464" height="25" fill="#dce6eb"/>
+<rect x="0" y="22" width="119.248" height="25" fill="#254c63"/>
+<text x="59.624" y="39" text-anchor="middle" font-family='"Times New Roman", Times, serif' font-size="14" font-style="normal" font-weight="bold" fill="#ffffff">25,7 %</text>
+<text x="291.624" y="39" text-anchor="middle" font-family='"Times New Roman", Times, serif' font-size="14" font-style="normal" font-weight="bold" fill="#172a36">74,3 %</text>
+<text x="232" y="64" text-anchor="middle" font-family='"Times New Roman", Times, serif' font-size="11.8" font-style="italic" font-weight="normal" fill="#172a36">Рис. 1. Предел точности для 1 000 различных правильных ответов,</text>
+<text x="232" y="78" text-anchor="middle" font-family='"Times New Roman", Times, serif' font-size="11.8" font-style="italic" font-weight="normal" fill="#172a36">если ответ определяет только номер шага. Это расчётная граница.</text>
+</svg>

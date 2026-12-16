@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "author": "Standards for Efficient Cryptography Group",
+    "title": "SEC 2. Recommended Elliptic Curve Domain Parameters",
+    "locator": "v2.0 (2010), § 2.4.1, p. 9 (PDF 13)",
+    "url": "https://www.secg.org/sec2-v2.pdf#page=13",
+    "locator_ru": "Издание 2.0, 2010. Раздел 2.4.1, страница 9 (лист 13 в PDF)."
+  },
+  {
+    "id": 2,
+    "author": "Emel Güneş Oruç",
+    "title": "Complete Break of the Elliptic Curve Discrete Logarithm Problem on Secp256k1. A Pure Mathematical Solution via Bridge Equation and MSN Trace Algorithm With Complete Implementation of Batch Recovery",
+    "locator": "2 Jul 2026 · §§ 4.6, 5, 6.1–6.2, 7.11–7.12, 8 · Academia.edu 169544514",
+    "url": "https://www.academia.edu/169544514/Complete_Break_of_the_Elliptic_Curve_Discrete_Logarithm_Problem_on_Secp256k1_A_Pure_Mathematical_Solution_via_Bridge_Equation_and_MSN_Trace_Algorithm_With_Complete_Implementation_of_Batch_Recovery",
+    "locator_ru": "2 июля 2026 года. Разделы 4.6, 5, 6.1, 6.2, 7.11, 7.12 и 8. Academia.edu, 169544514."
+  },
+  {
+    "id": 3,
+    "author": "Swen Werner",
+    "title": "When Breaking Elliptic Curve Cryptography (ECC) is a Piece of Cake. Linearizing secp256k1 through Midpoint Symmetry",
+    "locator": "Zenodo v6, 19 Jan 2026 · PDF pp. 9–11 · DOI 10.5281/zenodo.18304863",
+    "url": "https://doi.org/10.5281/zenodo.18304863",
+    "locator_ru": "Zenodo, 19 января 2026 года. Страницы 9, 10 и 11. DOI 10.5281/zenodo.18304863."
+  },
+  {
+    "id": 4,
+    "author": "Emel Güneş Oruç",
+    "title": "Blind Victory over the ECDLP. The Sixteen-Bit Ladder. A Blind and Complete Solver for the Elliptic-Curve Discrete Logarithm",
+    "locator": "23 Oct 2026 · §§ 3, 5, 8.1–8.2 · Academia.edu 179445760",
+    "url": "https://www.academia.edu/179445760/Blind_Victory_over_the_ECDLP_The_Sixteen_Bit_Ladder_A_Blind_and_Complete_Solver_for_the_Elliptic_Curve_Discrete_Logarithm",
+    "locator_ru": "23 октября 2026 года. Разделы 3, 5, 8.1 и 8.2. Academia.edu, 179445760."
+  },
+  {
+    "id": 5,
+    "author": "Malik Muhammad Usman",
+    "title": "N-K Universal Computer V6. Complete Technical Architecture",
+    "locator": "6 Jun 2026 · Part VIII, § 8.3, PDF p. 14 · DOI 10.5281/zenodo.20566287",
+    "url": "https://doi.org/10.5281/zenodo.20566287",
+    "locator_ru": "6 июня 2026 года. Часть VIII, раздел 8.3, страница 14. DOI 10.5281/zenodo.20566287."
+  },
+  {
+    "id": 6,
+    "author": "Kaoru Aguilera Katayama",
+    "title": "Deterministic Resolution of P = NP via Discrete Non-Equilibrium Lagrangian Gauge Dynamics. Complete Cryptographic Collapse, Socio-Economic Nullification, and the Eschatological Transition",
+    "locator": "17 Aug 2026 · Table 1, PDF pp. 5, 9 and notebook · DOI 10.5281/zenodo.21971858",
+    "url": "https://doi.org/10.5281/zenodo.21971858",
+    "locator_ru": "17 августа 2026 года. Таблица 1, страницы 5 и 9, файл с расчётами. DOI 10.5281/zenodo.21971858."
+  },
+  {
+    "id": 7,
+    "author": "Choi Min Wook",
+    "title": "Certifying Small Shor-ECDLP Quantum Circuits. Auditing Prior Hardware Claims, Blind Prospective Replication on IBM Heron r2, and Machine-Checked Lean 4 Verification",
+    "locator": "Zenodo v5, 11 Dec 2026 · abstract, PDF p. 1 · DOI 10.5281/zenodo.25076152",
+    "url": "https://doi.org/10.5281/zenodo.25076152",
+    "locator_ru": "11 декабря 2026 года. Аннотация, страница 1. DOI 10.5281/zenodo.25076152."
+  },
+  {
+    "id": 8,
+    "author": "Cipher.fail",
+    "title": "Is secp256k1 (Bitcoin curve) broken yet?",
+    "locator": "Status page · accessed 16 Dec 2026 · cipher.fail/secp256k1/",
+    "url": "https://cipher.fail/secp256k1/",
+    "locator_ru": "Состояние на 16 декабря 2026 года. cipher.fail/secp256k1/"
+  },
+  {
+    "id": 9,
+    "author": "Marin Ivezic",
+    "title": "Zhejiang Researchers Add a Third Subexponential ECDLP Claim, but No One Has Shown an Advantage at Real Key Sizes",
+    "locator": "PostQuantum, 26 Nov 2026 · postquantum.com/security-pqc/subexponential-ecdlp-attacks/",
+    "url": "https://postquantum.com/security-pqc/subexponential-ecdlp-attacks/",
+    "locator_ru": "PostQuantum, 26 ноября 2026 года."
+  },
+  {
+    "id": 10,
+    "author": "Sayash Kapoor and Arvind Narayanan",
+    "title": "Leakage and the Reproducibility Crisis in ML-based Science",
+    "locator": "2022 · arXiv 2207.07048 · general background",
+    "url": "https://arxiv.org/abs/2207.07048",
+    "locator_ru": "2022 год. arXiv 2207.07048."
+  },
+  {
+    "id": 11,
+    "author": "Massachusetts Institute of Technology",
+    "title": "Mathematics for Computer Science",
+    "locator": "2015 · § 14.8, rule 14.8.1 · PDF p. 582",
+    "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook.pdf#page=582",
+    "locator_ru": "Издание 2015 года. Раздел 14.8, правило 14.8.1, лист 582 в PDF."
+  },
+  {
+    "id": 12,
+    "author": "qBitTensor Labs",
+    "title": "Breaking BTC. A Public Stress-Test of the Elliptic-Curve Cryptography Securing Bitcoin",
+    "locator": "Enigma / Subnet 63 · PDF pp. 3, 6–7, Table 1 · qbittensorlabs.com",
+    "url": "https://www.qbittensorlabs.com/whitepapers/breaking-btc-whitepaper.pdf#page=3",
+    "locator_ru": "Enigma, Subnet 63. Страницы 3, 6 и 7, таблица 1."
+  },
+  {
+    "id": 13,
+    "author": "Aston Walker",
+    "title": "Breaking !Bitcoin. Shor Thaqalayn Simulation of Possibility and Impossibility of Breaking Bitcoin mBridge Encryption",
+    "locator": "8 Dec 2026 · Table IV, PDF pp. 2–3 · DOI 10.5281/zenodo.24959362",
+    "url": "https://doi.org/10.5281/zenodo.24959362",
+    "locator_ru": "8 декабря 2026 года. Страницы 2 и 3, таблица IV. DOI 10.5281/zenodo.24959362."
+  },
+  {
+    "id": 14,
+    "author": "Bitcoin Developer Guide",
+    "title": "Wallets",
+    "locator": "Wallet programs and signing · developer.bitcoin.org",
+    "url": "https://developer.bitcoin.org/devguide/wallets.html",
+    "locator_ru": "Устройство кошелька и подпись транзакций. developer.bitcoin.org."
+  }
+]
